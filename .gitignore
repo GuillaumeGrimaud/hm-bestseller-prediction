@@ -1,0 +1,19 @@
+# Kaggle data and everything derived from it: not redistributed (competition rules)
+data/*
+!data/README.md
+
+# outputs the notebook writes next to the data
+figures/*.svg
+figures/*.pdf
+tables/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
+venv/
+.env
+
+# OS
+.DS_Store
